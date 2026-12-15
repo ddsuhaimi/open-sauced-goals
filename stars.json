@@ -19,7 +19,7 @@
   },
   {
     "full_name": "bxcodec/go-clean-arch",
-    "stargazers_count": 10192,
+    "stargazers_count": 10186,
     "open_issues_count": 37,
     "forks_count": 1316
   },
@@ -31,8 +31,8 @@
   },
   {
     "full_name": "ospfranco/sol",
-    "stargazers_count": 3248,
-    "open_issues_count": 18,
+    "stargazers_count": 3252,
+    "open_issues_count": 19,
     "forks_count": 200
   },
   {
@@ -43,9 +43,9 @@
   },
   {
     "full_name": "shadcn-ui/taxonomy",
-    "stargazers_count": 19282,
+    "stargazers_count": 19285,
     "open_issues_count": 215,
-    "forks_count": 2742
+    "forks_count": 2741
   },
   {
     "full_name": "ddsuhaimi/fullstack-boilerplate",
@@ -69,19 +69,19 @@
     "full_name": "bbc/REST-API-example",
     "stargazers_count": 210,
     "open_issues_count": 2,
-    "forks_count": 1237
+    "forks_count": 1238
   },
   {
     "full_name": "rmanguinho/clean-react",
-    "stargazers_count": 1475,
+    "stargazers_count": 1474,
     "open_issues_count": 11,
-    "forks_count": 296
+    "forks_count": 295
   },
   {
     "full_name": "KaiHotz/react-rollup-boilerplate",
-    "stargazers_count": 310,
+    "stargazers_count": 311,
     "open_issues_count": 6,
-    "forks_count": 68
+    "forks_count": 70
   },
   {
     "full_name": "ariaghora/libdtree",
@@ -91,15 +91,15 @@
   },
   {
     "full_name": "CaiJimmy/hugo-theme-stack",
-    "stargazers_count": 6492,
+    "stargazers_count": 6490,
     "open_issues_count": 17,
     "forks_count": 1966
   },
   {
     "full_name": "adityatelange/hugo-PaperMod",
-    "stargazers_count": 14084,
-    "open_issues_count": 12,
-    "forks_count": 3422
+    "stargazers_count": 14095,
+    "open_issues_count": 13,
+    "forks_count": 3420
   },
   {
     "full_name": "ariaghora/villard",
@@ -115,13 +115,13 @@
   },
   {
     "full_name": "carbon-language/carbon-lang",
-    "stargazers_count": 34014,
-    "open_issues_count": 285,
-    "forks_count": 1617
+    "stargazers_count": 34004,
+    "open_issues_count": 287,
+    "forks_count": 1579
   },
   {
     "full_name": "prettier/pretty-quick",
-    "stargazers_count": 2292,
+    "stargazers_count": 2293,
     "open_issues_count": 21,
     "forks_count": 85
   },
@@ -145,15 +145,15 @@
   },
   {
     "full_name": "async-labs/saas",
-    "stargazers_count": 4536,
+    "stargazers_count": 4535,
     "open_issues_count": 19,
-    "forks_count": 743
+    "forks_count": 746
   },
   {
     "full_name": "ixartz/Next-js-Boilerplate",
-    "stargazers_count": 13106,
+    "stargazers_count": 13105,
     "open_issues_count": 4,
-    "forks_count": 2415
+    "forks_count": 2414
   },
   {
     "full_name": "jeeehaan/QoDe",
@@ -164,12 +164,12 @@
   {
     "full_name": "theodorusclarence/ts-nextjs-tailwind-starter",
     "stargazers_count": 3403,
-    "open_issues_count": 2,
-    "forks_count": 612
+    "open_issues_count": 1,
+    "forks_count": 610
   },
   {
     "full_name": "makinhs/toptal-rest-series",
-    "stargazers_count": 311,
+    "stargazers_count": 310,
     "open_issues_count": 6,
     "forks_count": 132
   },
@@ -177,6 +177,6 @@
     "full_name": "djizco/mern-boilerplate",
     "stargazers_count": 285,
     "open_issues_count": 5,
-    "forks_count": 99
+    "forks_count": 97
   }
 ]
